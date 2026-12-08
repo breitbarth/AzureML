@@ -1,6 +1,6 @@
 # Introductory Machine Learning Workshop
 
-**Stage: learning material with legacy notebook code.** This repository is named AzureML, but its inspected artifact is an introductory workshop notebook. It does not demonstrate an Azure service deployment.
+Can four measurements tell you what kind of iris you’re looking at? This older [workshop notebook](Intro_to_machine_learning.ipynb) shows how to learn from labeled flowers and check predictions on flowers set aside for that purpose.
 
 ## Process
 
